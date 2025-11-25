@@ -9,12 +9,12 @@ import Foundation
 
 extension CGFloat {
     func toInt() -> Int {
-        NSNumber(value: rounded()).intValue
+        Int(self.rounded())
     }
 }
 
 extension Double {
     func toInt() -> Int {
-        NSNumber(value: rounded()).intValue
+        Int(self.rounded())
     }
 }
